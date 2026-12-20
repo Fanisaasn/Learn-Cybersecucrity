@@ -1,10 +1,10 @@
-#apa itu cybersecurity
+# apa itu cybersecurity
 cybersecurity melibatkan  yang membantu mengamankan berbagai komponen digital jaringan data dan system computer dari akses digital yang tidak sah.
 
-#apa itu cyber attack
+# apa itu cyber attack
 Cyber attack (serangan siber) adalah upaya yang dilakukan oleh individu atau kelompok untuk menyerang sistem komputer, jaringan, atau perangkat digital dengan tujuan merusak, mencuri data, mengganggu layanan, atau mendapatkan akses tidak sah.
 
-#Jenis serangan siber ang rentan dialami
+# Jenis serangan siber ang rentan dialami
 1. malware attack
 banyak jenis malware seperti trojan, adware, dan spyware.
 malware bisa menyerang jika tidak hati hati contohnya jika mengunduh lampiran daring yang mencurigakan, system bisa rusak virus jahat tertentu yang tertanam dalam lampiran.

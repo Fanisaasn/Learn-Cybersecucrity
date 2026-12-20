@@ -1,4 +1,4 @@
-Infrared (IR) – Definition and Security Risks
+# Infrared (IR) – Definition and Security Risks
 Definition
 Infrared (IR) is a wireless communication method used for short- to mid-range data transmission between devices. 
 It has a longer wavelength than visible light but shorter than radio waves. IR radiation is invisible to the human eye and can only be detected by specific sensors or cameras.
